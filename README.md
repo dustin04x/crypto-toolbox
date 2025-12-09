@@ -82,13 +82,7 @@ python crypto_toolbox.py
 ### Interface Preview
 The tool features a categorized dashboard for quick access:
 
-```text
-  Encoding    |   Ciphers     |  Utils/Hash   |  Analysis
- ─────────────┼───────────────┼───────────────┼────────────
-  1 Base64    |  9  Caesar    | 20 SHA256     | 29 Freq.
-  2 Base32    | 10  ROT13     | 23 CRC32      | 30 Reverse
-  ...         | 17  Affine    | 28 Unix Time  | 99 Identify
-```
+![Interface Preview](image.png)
 
 ### Examples
 *   **Affine Cipher**: Requires a numeric Slope (A) and Intercept (B).
